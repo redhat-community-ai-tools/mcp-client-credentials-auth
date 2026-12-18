@@ -5,6 +5,19 @@ This file is auto-generated from [GitHub Releases](https://github.com/redhat-com
 
 ---
 
+## [v1.1.5](https://github.com/redhat-community-ai-tools/mcp-client-credentials-auth/releases/tag/v1.1.5) — 2026-12-18
+
+### Documentation
+* doc: changelog update by @velias in https://github.com/redhat-community-ai-tools/mcp-client-credentials-auth/pull/34
+### Other Changes
+* Bump the npm_and_yarn group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/redhat-community-ai-tools/mcp-client-credentials-auth/pull/35
+* chore: bump version to 1.1.5, deps updates, refresh base image by @velias in https://github.com/redhat-community-ai-tools/mcp-client-credentials-auth/pull/36
+
+
+**Full Changelog**: https://github.com/redhat-community-ai-tools/mcp-client-credentials-auth/compare/v1.1.4...v1.1.5
+
+---
+
 ## [v1.1.4](https://github.com/redhat-community-ai-tools/mcp-client-credentials-auth/releases/tag/v1.1.4) — 2026-11-19
 
 * Updated base image
